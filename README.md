@@ -1,13 +1,13 @@
 <div align="center">
 
-<!-- Düzeltilmiş, Yazıları Birbirine Girmeyen Dalgalı Banner -->
+<!-- Dalgalı Renkli Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2ff,50:7b2ff7,100:ff2a85&height=240§ion=header&text=QNT%20Projects&fontSize=46&fontColor=ffffff&fontAlignY=32&desc=Kod%2C%20G%C3%BCvenlik%20ve%20Yarat%C4%B1c%C4%B1%20Ara%C3%A7lar&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="QNT Projects Banner" />
 
 <br/>
 
-<!-- Kesin Çalışan ve Tam Ortalanmış Türkçe Animasyonlu Yazı -->
+<!-- Tam Ortalanmış Türkçe Animasyonlu Yazı -->
 <a href="https://github.com/qntprojects">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=750&height=45&lines=Merhaba!+QNT+Projects'e+Ho%C5%9F+Geldiniz;A%C4%9F+Analizi%2C+Sistem+G%C3%BCvenli%C4%9Fi+ve+Otomasyon;A%C3%A7%C4%B1k+Kaynakl%C4%B1+ve+H%C4%B1zl%C4%B1+%C3%87%C3%B6z%C3%BCmler+Geli%C5%9Ftiriyoruz" alt="Animasyonlu Başlık" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=460&height=42&lines=Merhaba!+QNT+Projects'e+Ho%C5%9F+Geldiniz;A%C4%9F+Analizi%2C+Sistem+G%C3%BCvenli%C4%9Fi;A%C3%A7%C4%B1k+Kaynakl%C4%B1+ve+H%C4%B1zl%C4%B1+%C3%87%C3%B6z%C3%BCmler" alt="Animasyonlu Başlık" />
 </a>
 
 <br/><br/>
