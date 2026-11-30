@@ -5,9 +5,9 @@
 
 <br/>
 
-<!-- Tam Ortalanmış Türkçe Animasyonlu Yazı -->
+<!-- Tam Ortalanmış, Kesilmeyen Türkçe Animasyonlu Yazı -->
 <a href="https://github.com/qntprojects">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=460&height=42&lines=Merhaba!+QNT+Projects'e+Ho%C5%9F+Geldiniz;A%C4%9F+Analizi%2C+Sistem+G%C3%BCvenli%C4%9Fi;A%C3%A7%C4%B1k+Kaynakl%C4%B1+ve+H%C4%B1zl%C4%B1+%C3%87%C3%B6z%C3%BCmler" alt="Animasyonlu Başlık" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=680&height=44&lines=Merhaba!+QNT+Projects'e+Ho%C5%9F+Geldiniz;A%C4%9F+Analizi%2C+Sistem+G%C3%BCvenli%C4%9Fi+ve+Otomasyon;A%C3%A7%C4%B1k+Kaynakl%C4%B1+ve+H%C4%B1zl%C4%B1+%C3%87%C3%B6z%C3%BCmler+Geli%C5%9Ftiriyoruz" alt="Animasyonlu Başlık" />
 </a>
 
 <br/><br/>
