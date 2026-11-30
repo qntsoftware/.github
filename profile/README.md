@@ -3,13 +3,6 @@
 <!-- Dalgalı Renkli Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2ff,50:7b2ff7,100:ff2a85&height=240§ion=header&text=QNT%20Projects&fontSize=46&fontColor=ffffff&fontAlignY=32&desc=Kod%2C%20G%C3%BCvenlik%20ve%20Yarat%C4%B1c%C4%B1%20Ara%C3%A7lar&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="QNT Projects Banner" />
 
-<br/>
-
-<!-- Kısa ve Dengeli Satırlarla Tam Ortalanmış Türkçe Animasyonlu Yazı -->
-<a href="https://github.com/qntprojects">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=15&duration=2800&pause=1000&color=38BDF8¢er=true&vCenter=true&width=520&height=38&lines=QNT+Projects'e+Ho%C5%9F+Geldiniz;A%C4%9F+Analizi+%26+Sistem+G%C3%BCvenli%C4%9Fi;A%C3%A7%C4%B1k+Kaynak+%26+H%C4%B1zl%C4%B1+%C3%87%C3%B6z%C3%BCmler" alt="Animasyonlu Başlık" />
-</a>
-
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Lisans-MIT-38bdf8?style=for-the-badge" alt="MIT Lisansı" />
