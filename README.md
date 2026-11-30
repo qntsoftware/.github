@@ -1,20 +1,20 @@
 <div align="center">
 
-<!-- Dalgalı Renkli Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2ff,50:7b2ff7,100:ff2a85&height=210§ion=header&text=QNT%20Projects&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Kod%2C%20G%C3%BCvenlik%20ve%20Yarat%C4%B1c%C4%B1%20Ara%C3%A7lar%20%E2%9C%A8&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="QNT Projects Banner" />
+<!-- Düzeltilmiş, Yazıları Birbirine Girmeyen Dalgalı Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2ff,50:7b2ff7,100:ff2a85&height=240§ion=header&text=QNT%20Projects&fontSize=46&fontColor=ffffff&fontAlignY=32&desc=Kod%2C%20G%C3%BCvenlik%20ve%20Yarat%C4%B1c%C4%B1%20Ara%C3%A7lar&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="QNT Projects Banner" />
 
-<!-- Tam Ortalanmış Türkçe Animasyonlu Yazı -->
-<p align="center">
-  <a href="https://github.com/qntprojects">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8¢er=true&vCenter=true&width=800&lines=Merhaba!+QNT+Projects'e+Ho%C5%9F+Geldiniz+%F0%9F%91%8B;A%C4%9F+Analizi%2C+Sistem+G%C3%BCvenli%C4%9Fi+ve+Otomasyon+Ara%C3%A7lar%C4%B1;A%C3%A7%C4%B1k+Kaynakl%C4%B1+ve+H%C4%B1zl%C4%B1+%C3%87%C3%B6z%C3%BCmler+Geli%C5%9Ftiriyoruz+%F0%9F%9A%80" alt="Animasyonlu Başlık" />
-  </a>
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Lisans-MIT-38bdf8?style=for-the-badge" alt="MIT Lisansı" />
-  <img src="https://img.shields.io/badge/A%C3%A7%C4%B1k%20Kaynak-%E2%9D%A4-ff2a85?style=for-the-badge" alt="Açık Kaynak" />
-  <img src="https://img.shields.io/badge/Durum-Aktif-7b2ff7?style=for-the-badge" alt="Durum Aktif" />
-</p>
+<!-- Kesin Çalışan ve Tam Ortalanmış Türkçe Animasyonlu Yazı -->
+<a href="https://github.com/qntprojects">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=750&height=45&lines=Merhaba!+QNT+Projects'e+Ho%C5%9F+Geldiniz;A%C4%9F+Analizi%2C+Sistem+G%C3%BCvenli%C4%9Fi+ve+Otomasyon;A%C3%A7%C4%B1k+Kaynakl%C4%B1+ve+H%C4%B1zl%C4%B1+%C3%87%C3%B6z%C3%BCmler+Geli%C5%9Ftiriyoruz" alt="Animasyonlu Başlık" />
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Lisans-MIT-38bdf8?style=for-the-badge" alt="MIT Lisansı" />
+<img src="https://img.shields.io/badge/A%C3%A7%C4%B1k%20Kaynak-%E2%9D%A4-ff2a85?style=for-the-badge" alt="Açık Kaynak" />
+<img src="https://img.shields.io/badge/Durum-Aktif-7b2ff7?style=for-the-badge" alt="Durum Aktif" />
 
 </div>
 
