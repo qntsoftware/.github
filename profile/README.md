@@ -41,6 +41,12 @@ Organizasyonumuzdaki yeni projelerin yanı sıra kurucumuz **[@qntsoftware](http
 
 ---
 
+<div align="center">
+
+[![VE DAHA FAZLASI](https://img.shields.io/badge/VE%20DAHA%20FAZLASI%20%E2%86%92-38BDF8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/qntsoftware?tab=repositories)
+
+</div>
+
 ## Katkıda Bulunma ve Lisans
 
 Projelerimizi inceleyebilir, **Issue** açarak fikir verebilir veya **Pull Request** göndererek geliştirmeye ortak olabilirsiniz. Paylaşılan açık kaynak araçlar eğitim, araştırma ve yetkili güvenlik testleri amacıyla **MIT Lisansı** altında sunulmaktadır.
